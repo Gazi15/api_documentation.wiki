@@ -15,7 +15,9 @@ Stripe APU supports the following types of authentication:
 
 ## Request and Responses of the Stripe API
 What at the requests you can use 
-What can you expect as a response
+...What can you expect as a response
+...200 OK...
+400 Bad Request...
 
 ## Functionality
 What you can do with given API
@@ -25,7 +27,39 @@ As a developer using api you can:
 ### Balance
 You can use the balance request to find out the amount of money in credit card
 
-GET operation is possible only for this request!
+**GET **operation is possible only for this request!
 End-point for this operation:
-**{{baseUrl}}/v1/balance**
+****{{baseUrl}}/v1/balance****
+
+### Responses
+Responses will return standard codes:
+
+Code: `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
+### Parameters:
+
+`parameter1 `- this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example...
 
