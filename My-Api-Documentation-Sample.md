@@ -27,6 +27,5 @@ You can use the balance request to find out the amount of money in credit card
 
 GET operation is possible only for this request!
 End-point for this operation:
-
-{{baseUrl}}/v1/balance
+**{{baseUrl}}/v1/balance**
 
