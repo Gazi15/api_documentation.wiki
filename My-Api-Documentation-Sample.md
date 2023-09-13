@@ -1,7 +1,7 @@
 This is the technical writing portfolio
 
 
-#Sample Stripe API Documentation
+# Sample Stripe API Documentation
 ## Introduction
 -> What is Stripe, What is this API all about 
 
