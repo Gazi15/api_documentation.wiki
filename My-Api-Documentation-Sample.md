@@ -6,12 +6,12 @@ This is the technical writing portfolio
 -> What is Stripe, What is this API all about 
 
 ## How to connect to Stripe API
-... To connect to Stripe API, you need to use the x url
+To connect to Stripe API, you need to use the x url
 You also need to register for an account on stripe.com
 
 ## How to Authenticate to Stripe API
 Stripe APU supports the following types of authentication:
-- bareer token ....
+- bareer token ...
 
 ## Request and Responses of the Stripe API
 What at the requests you can use 
@@ -27,5 +27,6 @@ You can use the balance request to find out the amount of money in credit card
 
 GET operation is possible only for this request!
 End-point for this operation:
+
 {{baseUrl}}/v1/balance
 
